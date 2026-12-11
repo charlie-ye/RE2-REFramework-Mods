@@ -1,0 +1,14 @@
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# REFramework runtime output
+re2_framework_log.txt
+re2_fw_config.txt
+ref_ui.ini
+*.dmp
+
+# Build leftovers
+__pycache__/
+*.pyc
